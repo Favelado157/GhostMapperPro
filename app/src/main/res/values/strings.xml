@@ -1,1 +1,4 @@
-<resources><string name="accessibility_description">Permite mapear teclas físicas para toques em posições configuradas na tela. Ative somente quando desejar usar o mapeador.</string></resources>
+<resources>
+    <string name="app_name">Zyon Mouse Pro</string>
+    <string name="accessibility_description">Serviço opcional para mapear teclas físicas em gestos de toque configurados pelo usuário.</string>
+</resources>
