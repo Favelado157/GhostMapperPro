@@ -6,6 +6,7 @@
     <application
         android:allowBackup="false"
         android:label="Zyon Mouse Pro"
+        android:icon="@drawable/zyon_launcher"
         android:theme="@android:style/Theme.Material.NoActionBar"
         android:supportsRtl="true">
         <activity
