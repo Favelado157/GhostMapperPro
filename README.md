@@ -32,7 +32,7 @@ gradlew.bat assembleDebug
 
 Saída esperada: app/build/outputs/apk/debug/app-debug.apk.
 
-> Se o repositório não contiver os arquivos do Gradle Wrapper, use o Gradle instalado ou gere o wrapper pelo Android Studio antes de executar o comando.
+O arquivo gradlew.bat incluído baixa e prepara Gradle 8.9 na primeira execução no Windows. No Android Studio, abra o projeto e permita a sincronização das dependências.
 
 ## Configuração inicial
 
@@ -47,7 +47,7 @@ Saída esperada: app/build/outputs/apk/debug/app-debug.apk.
 - **Root:** a versão atual apenas verifica se o comando su consegue executar e retorna UID 0. Ainda não existe backend de injeção de eventos via root.
 - **Shizuku:** verifica Binder e pede autorização; ainda não executa comandos de mapeamento por meio do serviço Shizuku.
 - **USB / Computer e Wireless:** mostram orientação; não implementam ainda um cliente ADB nem protocolo de ativação.
-- **Device-by-Device:** a identificação/validação de compatibilidade por modelo ainda precisa ser desenvolvida.
+- **Device-by-Device:** exibe fabricante, modelo e versão/API do Android. A validação funcional por modelo ainda precisa de testes físicos.
 - **Mapeamento:** somente teclas físicas encaminhadas ao AccessibilityService e toques pontuais. Mouse relativo, captura de cursor, WASD simultâneo, botões de mouse, scroll e câmera FPS ainda não estão implementados.
 - A compatibilidade depende da versão Android, fabricante, jogo e política de acessibilidade. O Android ou o jogo podem bloquear eventos.
 
