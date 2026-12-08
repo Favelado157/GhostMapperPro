@@ -66,6 +66,10 @@ class MainActivity : Activity() {
                     when (name) {
                         "ROOT" -> Toast.makeText(this@MainActivity, ActivationManager.checkRoot(), Toast.LENGTH_LONG).show()
                         "SHIZUKU" -> ActivationManager.requestShizuku(this@MainActivity) { msg -> Toast.makeText(this@MainActivity, msg, Toast.LENGTH_LONG).show() }
+                        "DEVICE-BY-DEVICE" -> android.app.AlertDialog.Builder(this@MainActivity)
+                            .setTitle("Diagnóstico do dispositivo")
+                            .setMessage(DeviceCompatibility.describe())
+                            .setPositiveButton("OK", null).show()
                         else -> showMethodInfo(name, detail)
                     }
                 }
