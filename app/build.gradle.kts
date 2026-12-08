@@ -6,15 +6,15 @@ plugins {
 }
 
 android {
-    namespace = "com.ghostmapper.pro"
+    namespace = "com.zyonmouse.pro"
     compileSdk = 35
 
     defaultConfig {
-        applicationId = "com.ghostmapper.pro"
+        applicationId = "com.zyonmouse.pro"
         minSdk = 26
         targetSdk = 35
-        versionCode = 1
-        versionName = "0.1"
+        versionCode = 2
+        versionName = "0.2.0"
     }
 
     compileOptions {
@@ -24,7 +24,9 @@ android {
 }
 
 kotlin {
-    compilerOptions {
-        jvmTarget.set(JvmTarget.JVM_17)
-    }
+    compilerOptions { jvmTarget.set(JvmTarget.JVM_17) }
+}
+
+dependencies {
+    implementation("dev.rikka.shizuku:api:13.1.5")
 }
